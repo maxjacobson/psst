@@ -12,7 +12,7 @@ keywords = ["secrets", "cli"]
 [dependencies]
 anyhow = "1.0.97"
 log = "~0.4"
-rprompt = "~2.2"
+rprompt = "~2.3"
 thiserror = "2.0.12"
 toml = "~1.2"
 xdg = "~3.0"
